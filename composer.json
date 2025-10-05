@@ -1,0 +1,9 @@
+{
+  "name": "auto-repo-mgdji3pa-15",
+  "description": "A simple PHP project",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": ">=7.4"
+  }
+}
